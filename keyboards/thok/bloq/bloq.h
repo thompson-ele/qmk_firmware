@@ -17,6 +17,7 @@
 #pragma once
 
 #include "quantum.h"
+#define ___ KC_NO
 
 /* This is a shortcut to help you visually see your layout.
  *
@@ -27,11 +28,13 @@
  * represents the switch matrix.
  */
 #define LAYOUT_all( \
-    k00, k01, k02,  \
+              k00,  \
     k10, k11, k12,  \
-    k20, k21, k22   \
+    k20, k21, k22,  \
+    k30, k31, k32   \
 ){ \
-    { k00, k01, k02 },  \
+    { k00, ___, ___ },  \
     { k10, k11, k12 },  \
-    { k20, k21, k22 }   \
+    { k20, k21, k22 },  \
+    { k30, k31, k32 }   \
 }

@@ -27,7 +27,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 #define PRODUCT      Bloq
 
 /* key matrix size */
-#define MATRIX_ROWS 3
+#define MATRIX_ROWS 4
 #define MATRIX_COLS 3
 
 /*
@@ -40,14 +40,14 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
  *                  ROW2COL = ROW = Anode (+), COL = Cathode (-, marked on diode)
  *
  */
-#define MATRIX_ROW_PINS { D3, D4, F1 }
-#define MATRIX_COL_PINS { D5, D6, F0 }
+#define MATRIX_ROW_PINS { D3, D4, D5, F4 }
+#define MATRIX_COL_PINS { F1, F0, D6 }
 #define UNUSED_PINS
 
 /* COL2ROW, ROW2COL */
 #define DIODE_DIRECTION COL2ROW
 
-#define RGB_DI_PIN D7
+#define RGB_DI_PIN D2
 #define RGBLED_NUM 9
 #define RGBLIGHT_ANIMATIONS
 
