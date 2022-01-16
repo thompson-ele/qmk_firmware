@@ -19,27 +19,20 @@
 // Default rotary encoder functionality
 bool encoder_update_kb(uint8_t index, bool clockwise) {
     if (!encoder_update_user(index, clockwise)) { return false; }
-    if (index == 0) { /* First encoder */
+    if (index == 0) {
       switch(biton32(layer_state)) {
-          case 0:
-              if (clockwise) {
-                  tap_code_delay(KC_AUDIO_VOL_UP, 10);
-              } else {
-                  tap_code_delay(KC_AUDIO_VOL_DOWN, 10);
-              }
-              break;
           case 1:
               if (clockwise) {
-                  tap_code16(LCTL(KC_PPLS));  // CTRL+NumpadPlus
+                  tap_code(KC_PGDN);  // Page up
               } else {
-                  tap_code16(LCTL(KC_PMNS));   // CTRL+NumpadMinus
+                  tap_code(KC_PGUP);  // Page down
               }
               break;
           case 2:
               if (clockwise) {
-                  tap_code(KC_PGDN);
+                  tap_code16(LCTL(KC_PPLS));  // Zoom In: CTRL+NumpadPlus
               } else {
-                  tap_code(KC_PGUP);
+                  tap_code16(LCTL(KC_PMNS));   // Zoom Out: CTRL+NumpadMinus
               }
               break;
           case 3:
@@ -58,9 +51,9 @@ bool encoder_update_kb(uint8_t index, bool clockwise) {
               break;
           default:
               if (clockwise) {
-                  tap_code_delay(KC_AUDIO_VOL_UP, 10);
+                  tap_code_delay(KC_AUDIO_VOL_UP, 10); // Volume up
               } else {
-                  tap_code_delay(KC_AUDIO_VOL_DOWN, 10);
+                  tap_code_delay(KC_AUDIO_VOL_DOWN, 10); // Volume down
               }
               break;
       }
@@ -71,9 +64,9 @@ bool encoder_update_kb(uint8_t index, bool clockwise) {
 #ifdef RGB_MATRIX_ENABLE
 led_config_t g_led_config = { {
   // Key Matrix to LED Index
-  { 0,  3,  6 },
-  { 1,  4,  7 },
-  { 2,  5,  8 }
+  { 0, 3, 6 },
+  { 1, 4, 7 },
+  { 2, 5, 8 }
 }, {
   // LED Index to Physical Position
   { 0,  0 }, { 112,  0 }, { 224,  0 },
@@ -87,6 +80,7 @@ led_config_t g_led_config = { {
 } };
 #endif
 
+// OLED
 #ifdef OLED_DRIVER_ENABLE
 
 static void render_oled_layer_0(void) {

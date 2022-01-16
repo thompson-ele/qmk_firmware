@@ -34,31 +34,31 @@
 const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     [0] = LAYOUT_all(
                             TO(1),
-        RGB_MOD,  KC_TRNS,  TO(1),
+        RGB_MOD,  KC_TRNS,  KC_TRNS,
         KC_TRNS,  KC_UP,    KC_TRNS,
         KC_LEFT,  KC_DOWN,  KC_RGHT
     ),
     [1] = LAYOUT_all(
                             TO(2),
-        KC_TRNS,  KC_TRNS,  TO(2),
-        RGB_TOG,  RGB_MOD,  RGB_RMOD,
-        RGB_VAI,  RGB_VAD,  KC_TRNS
+        KC_MUTE,  KC_MPLY,  KC_MSTP,
+        KC_VOLU,  KC_MPRV,  KC_MNXT,
+        KC_VOLD,  KC_TRNS,  KC_TRNS
     ),
     [2] = LAYOUT_all(
                             TO(3),
-        UNDO,     REDO,     TO(3),
+        UNDO,     REDO,     KC_DEL,
         COPY,     CUT,      PASTE,
-        PPASTE,   KC_SPC,   KC_DELETE
+        PPASTE,   KC_SPC,   KC_TRNS
     ),
     [3] = LAYOUT_all(
                             TO(4),
-        KC_TRNS,  KC_TRNS,  TO(4),
+        KC_TRNS,  KC_TRNS,  KC_TRNS,
         KC_TRNS,  KC_TRNS,  KC_TRNS,
         KC_TRNS,  KC_TRNS,  KC_TRNS
     ),
     [4] = LAYOUT_all(
                             TO(0),
-        KC_TRNS,  KC_TRNS,  TO(0),
+        KC_TRNS,  KC_TRNS,  KC_TRNS,
         KC_TRNS,  KC_TRNS,  KC_TRNS,
         KC_TRNS,  KC_TRNS,  KC_TRNS
     )
