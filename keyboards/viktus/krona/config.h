@@ -66,7 +66,13 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 #define RGB_DI_PIN A15
 #ifdef RGB_DI_PIN
-#    define RGBLED_NUM 1
+#    define RGBLED_NUM 10
+#    define WS2812_PWM_DRIVER PWMD2
+#    define WS2812_PWM_CHANNEL 2
+#    define WS2812_PWM_PAL_MODE 1
+#    define WS2812_DMA_STREAM STM32_DMA1_STREAM2
+#    define WS2812_DMA_CHANNEL 2
+
 #    define RGBLIGHT_HUE_STEP 8
 #    define RGBLIGHT_SAT_STEP 8
 #    define RGBLIGHT_VAL_STEP 8

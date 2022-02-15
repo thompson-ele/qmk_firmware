@@ -4,6 +4,8 @@ MCU = STM32F072
 # Bootloader selection
 BOOTLOADER = stm32-dfu
 
+WS2812_DRIVER = pwm
+
 # Build Options
 #   change yes to no to disable
 #
