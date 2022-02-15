@@ -13,22 +13,22 @@ enum layer_names {
 
 const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     /* Base */
-    [_BASE] = LAYOUT(
+    [_BASE] = LAYOUT_all(
         KC_1, KC_2, KC_3,
-        KC_4, KC_5, KC_6
+        KC_4, KC_5, KC_6,
         KC_7, KC_8, MO(1)
     ),
-    [_FN] = LAYOUT(
+    [_FN] = LAYOUT_all(
         KC_A, KC_B, KC_C,
         KC_D, KC_E, KC_F,
         KC_G, KC_H, KC_I
     ),
-    [_TRADESMADEMEDOTHIS] = LAYOUT(
+    [_TRADESMADEMEDOTHIS] = LAYOUT_all(
         KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS
     ),
-    [_ANOTHERONE] = LAYOUT(
+    [_ANOTHERONE] = LAYOUT_all(
         KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS,
         KC_TRNS, KC_TRNS, KC_TRNS
