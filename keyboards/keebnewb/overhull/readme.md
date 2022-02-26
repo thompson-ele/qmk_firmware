@@ -2,11 +2,11 @@
 
 ![overhull](imgur.com image replace me!)
 
-*A short description of the keyboard/project*
+A plateless, Choc V2 replacement PCB for the Hull keyboard. No stabs, no problems.
 
 * Keyboard Maintainer: [keebnewb](https://github.com/thompson-ele)
-* Hardware Supported: *The PCBs, controllers supported*
-* Hardware Availability: *Links to where you can find this hardware*
+* Hardware Supported: overhull PCB
+* Hardware Availability: Contact keebnewb
 
 Make example for this keyboard (after setting up your build environment):
 
