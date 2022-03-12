@@ -1,10 +1,8 @@
 # MCU name
-MCU = STM32F072
+MCU = atmega32u4
 
 # Bootloader selection
-BOOTLOADER = stm32-dfu
-
-WS2812_DRIVER = pwm
+BOOTLOADER = atmel-dfu
 
 # Build Options
 #   change yes to no to disable

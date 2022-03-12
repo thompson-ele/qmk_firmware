@@ -40,8 +40,8 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
  *                  ROW2COL = ROW = Anode (+), COL = Cathode (-, marked on diode)
  *
  */
-#define MATRIX_ROW_PINS { B12, B11, B10, B2, B1, B0, A7, A6, A5, A4, B13, B14 }
-#define MATRIX_COL_PINS { A0, A1, A2, A3, B15, A8, A9, A10, A13, A14 }
+#define MATRIX_ROW_PINS { F6, F7, C7, C6, B6, B5, B4, D7, D6, D4, F1, F4 }
+#define MATRIX_COL_PINS { D0, D2, D3, D5, F5, F0, E6, B3, B2, B1 }
 #define UNUSED_PINS
 
 /* COL2ROW, ROW2COL */
@@ -49,28 +49,9 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 #define DYNAMIC_KEYMAP_LAYER_COUNT 3
 
-/*
- * Split Keyboard specific options, make sure you have 'SPLIT_KEYBOARD = yes' in your rules.mk, and define SOFT_SERIAL_PIN.
- */
-//#define SOFT_SERIAL_PIN D0  // or D1, D2, D3, E6
-
-// #define LED_NUM_LOCK_PIN
-// #define LED_CAPS_LOCK_PIN
-// #define LED_SCROLL_LOCK_PIN
-//#define LED_COMPOSE_PIN B3
-//#define LED_KANA_PIN B4
-
-//#define BACKLIGHT_PIN B7
-//#define BACKLIGHT_LEVELS 3
-//#define BACKLIGHT_BREATHING
-
-#define RGB_DI_PIN A15
+#define RGB_DI_PIN D1
 #ifdef RGB_DI_PIN
 #    define RGBLED_NUM 10
-#    define WS2812_PWM_DRIVER PWMD2
-#    define WS2812_PWM_CHANNEL 1
-#    define WS2812_PWM_PAL_MODE 2
-
 #    define RGBLIGHT_HUE_STEP 8
 #    define RGBLIGHT_SAT_STEP 8
 #    define RGBLIGHT_VAL_STEP 8
