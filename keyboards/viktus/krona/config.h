@@ -1,5 +1,5 @@
 /*
-Copyright 2021 keebnewb
+Copyright 2022 keebnewb
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
@@ -51,31 +51,36 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 #define RGB_DI_PIN D1
 #ifdef RGB_DI_PIN
-#    define RGBLED_NUM 10
-#    define RGBLIGHT_HUE_STEP 8
-#    define RGBLIGHT_SAT_STEP 8
-#    define RGBLIGHT_VAL_STEP 8
-#    define RGBLIGHT_LIMIT_VAL 255 /* The maximum brightness level */
-#    define RGBLIGHT_SLEEP  /* If defined, the RGB lighting will be switched off when the host goes to sleep */
+#    define RGBLED_NUM 1
+#    ifdef RGBLIGHT_ENABLE
+#       define RGBLIGHT_HUE_STEP 8
+#       define RGBLIGHT_SAT_STEP 8
+#       define RGBLIGHT_VAL_STEP 8
+#       define RGBLIGHT_LIMIT_VAL 255 /* The maximum brightness level */
+#       define RGBLIGHT_SLEEP  /* If defined, the RGB lighting will be switched off when the host goes to sleep */
+#       define RGBLIGHT_DEFAULT_VAL 76
+#       define RGBLIGHT_LAYERS_RETAIN_VAL /* Allows light layers (indicator lights) to use configured brightness */
+#       define RGBLIGHT_LAYERS_OVERRIDE_RGB_OFF /* Allows indicator light layers to work even if LEDs are off */
 /*== all animations enable ==*/
-#    define RGBLIGHT_ANIMATIONS
-#    define RGBLIGHT_LAYERS
+#       define RGBLIGHT_ANIMATIONS
+#       define RGBLIGHT_LAYERS
 /*== or choose animations ==*/
-//#    define RGBLIGHT_EFFECT_BREATHING
-//#    define RGBLIGHT_EFFECT_RAINBOW_MOOD
-//#    define RGBLIGHT_EFFECT_RAINBOW_SWIRL
-//#    define RGBLIGHT_EFFECT_SNAKE
-//#    define RGBLIGHT_EFFECT_KNIGHT
-//#    define RGBLIGHT_EFFECT_CHRISTMAS
-//#    define RGBLIGHT_EFFECT_STATIC_GRADIENT
-//#    define RGBLIGHT_EFFECT_RGB_TEST
-//#    define RGBLIGHT_EFFECT_ALTERNATING
+//#       define RGBLIGHT_EFFECT_BREATHING
+//#       define RGBLIGHT_EFFECT_RAINBOW_MOOD
+//#       define RGBLIGHT_EFFECT_RAINBOW_SWIRL
+//#       define RGBLIGHT_EFFECT_SNAKE
+//#       define RGBLIGHT_EFFECT_KNIGHT
+//#       define RGBLIGHT_EFFECT_CHRISTMAS
+//#       define RGBLIGHT_EFFECT_STATIC_GRADIENT
+//#       define RGBLIGHT_EFFECT_RGB_TEST
+//#       define RGBLIGHT_EFFECT_ALTERNATING
 /*== customize breathing effect ==*/
 /*==== (DEFAULT) use fixed table instead of exp() and sin() ====*/
-//#    define RGBLIGHT_BREATHE_TABLE_SIZE 256      // 256(default) or 128 or 64
+//#       define RGBLIGHT_BREATHE_TABLE_SIZE 256      // 256(default) or 128 or 64
 /*==== use exp() and sin() ====*/
-//#    define RGBLIGHT_EFFECT_BREATHE_CENTER 1.85  // 1 to 2.7
-//#    define RGBLIGHT_EFFECT_BREATHE_MAX    255   // 0 to 255
+//#       define RGBLIGHT_EFFECT_BREATHE_CENTER 1.85  // 1 to 2.7
+//#       define RGBLIGHT_EFFECT_BREATHE_MAX    255   // 0 to 255
+#    endif
 #endif
 
 /* Debounce reduces chatter (unintended double-presses) - set 0 if debouncing is not needed */
