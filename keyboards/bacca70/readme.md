@@ -1,12 +1,15 @@
 # Bacca70
 
-![Bacca70](https://imgur.com/TQMALjwh.png)
+![Bacca70](https://i.imgur.com/TQMALjwh.png)
 
 The Bacca70 is a winkeyless (WKL) 60% layout that includes a F-row. It's classy, hefty and it was designed by Chewwy (of MechsOnDeck) and BlindAssassin.
 
 * Keyboard Maintainer: [keebnewb](https://github.com/thompson-ele)  
 * Hardware Supported: Bacca70 PCB and the ortholinear variant the DeBaccaBean PCB
 * Hardware Availability: [3DKeebs](https://3dkeebs.com/)
+
+## Layout Options
+![Bacca70 Layout Options](https://i.imgur.com/yJQ482v.png)
 
 ## Bootloader
 
