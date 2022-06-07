@@ -39,6 +39,7 @@ void keyboard_pre_init_user(void) {
 
 // Enable the LED layers and default LED color
 void keyboard_post_init_user(void) {
+    rgblight_disable_noeeprom();
     rgblight_layers = my_rgb_layers;
 }
 
