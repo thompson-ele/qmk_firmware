@@ -4,7 +4,7 @@
 
 The Viktus Krona is a WKL TKL + left macro column designed by BlindAssassin111. The board supports ANSI and ISO modifiers, split backspace, stepped/non-stepped caps lock as well as a 10u spacebar. It also has a single RGB LED which can be used as a LED indicator.
 
-* Keyboard Maintainer: blindassassin111, [keebnewb](https://github.com/thompson-ele)
+* Keyboard Maintainer: [keebnewb](https://github.com/thompson-ele)
 * Hardware Supported: Krona
 * Hardware Availability: <https://www.Viktus.Design>
 
@@ -20,6 +20,8 @@ See the [build environment setup](https://docs.qmk.fm/#/getting_started_build_to
 
 ## Bootloader
 
-To enter bootloader mode you can use:
+Enter the bootloader in 3 ways:
 
-* **Physical reset button**: Briefly press the button on the back of the PCB
+* **Bootmagic reset**: Hold down the key at (0,0) in the matrix (usually the top left key or Escape) and plug in the keyboard
+* **Physical reset button**: Briefly press the button on the back of the PCB - some may have pads you must short instead
+* **Keycode in layout**: Press the key mapped to `RESET` if it is available
