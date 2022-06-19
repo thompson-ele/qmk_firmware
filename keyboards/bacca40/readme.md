@@ -1,12 +1,12 @@
-# bacca40
+# Bacca40
 
-![Bacca40](https://imgur.com/a/hBKkEc4)
+![Bacca40](https://i.imgur.com/a/hBKkEc4.png)
 
 *A short description of the keyboard/project*
 
 * Keyboard Maintainer: [keebnewb](https://github.com/thompson-ele)
-* Hardware Supported: *The PCBs, controllers supported*
-* Hardware Availability: *Links to where you can find this hardware*
+* Hardware Supported: Bacca40 PCB
+* Hardware Availability: Available only through a private group buy in the Mechs on Deck Discord server.
 
 Make example for this keyboard (after setting up your build environment):
 
