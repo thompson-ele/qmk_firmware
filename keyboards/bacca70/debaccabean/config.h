@@ -30,6 +30,9 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 #define MATRIX_ROWS 12
 #define MATRIX_COLS 8
 
+#undef MATRIX_ROW_PINS
+#undef MATRIX_COL_PINS
+
 //                         0   1   2   3   4   5   6   7   8   9   A   B
 #define MATRIX_ROW_PINS { D3, D5, D4, D6, D7, B4, B5, B6, C6, C7, F0, E6 }
 #define MATRIX_COL_PINS { D0, D1, D2, F7, F6, F5, F4, F1 }
