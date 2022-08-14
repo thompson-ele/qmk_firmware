@@ -156,6 +156,12 @@ bool ec_matrix_scan(matrix_row_t current_matrix[]) {
                 high_threshold = 49;
             }
 
+            // lower threshold for enter: (50 rest, 75 act, 120 btm)
+            else if (row == 2 && col == 15) {
+                low_threshold = 80;
+                high_threshold = 85;
+            }
+
             // Lower threshold for right shift: 1.75U(35 rest, 50 act, 69 btm)
             else if ((row == 3 || row == 4) && col == 14) {
                 low_threshold = 45;
