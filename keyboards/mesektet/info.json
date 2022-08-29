@@ -1,6 +1,6 @@
 {
     "manufacturer": "sidrow",
-    "keyboard_name": "mesektet",
+    "keyboard_name": "Mesektet",
     "maintainer": "sidrow",
     "bootloader": "atmel-dfu",
     "diode_direction": "COL2ROW",
@@ -13,14 +13,14 @@
         "nkro": true
     },
     "matrix_pins": {
-        "cols": ["C2", "C2", "C2", "C2"],
-        "rows": ["D1", "D1", "D1", "D1"]
+        "cols": ["B0", "B1", "B2", "B3", "D5", "D4", "D6", "D7", "B4", "B5", "B6", "C6"],
+        "rows": ["D3", "D2", "D1", "D0", "F7"]
     },
     "processor": "atmega32u4",
     "url": "",
     "usb": {
         "device_version": "1.0.0",
-        "pid": "0x0000",
+        "pid": "0x0001",
         "vid": "0xFEED"
     },
     "layouts": {
