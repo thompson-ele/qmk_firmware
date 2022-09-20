@@ -1,12 +1,12 @@
-# mesektet
+# Mesektet
 
-![mesektet](imgur.com image replace me!)
+![mesektet](https://imgur.com/a/YF9s1R5)
 
-*A short description of the keyboard/project*
+Mesektet is a 12u, uniform stagger 40s layout with several 7u spacebar options.
 
-* Keyboard Maintainer: [sidrow](https://github.com/sidrow)
-* Hardware Supported: *The PCBs, controllers supported*
-* Hardware Availability: *Links to where you can find this hardware*
+* Keyboard Maintainer: sidrow
+* Hardware Supported: Mesektet PCB
+* Hardware Availability: Contact sidrow#9348 on Discord
 
 Make example for this keyboard (after setting up your build environment):
 

@@ -17,11 +17,18 @@
         "rows": ["D3", "D2", "D1", "D0", "F7"]
     },
     "processor": "atmega32u4",
+    "rgblight": {
+        "led_count": 17,
+        "pin": "F4",
+        "animations": {
+            "all": true
+        }
+    },
     "url": "",
     "usb": {
         "device_version": "1.0.0",
         "pid": "0x0001",
-        "vid": "0xFEED"
+        "vid": "0x9348"
     },
     "layouts": {
         "LAYOUT_ortho_4x4": {
