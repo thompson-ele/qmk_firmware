@@ -20,7 +20,7 @@
 
 /* key matrix size */
 #define MATRIX_ROWS 5
-#define MATRIX_COLS 18
+#define MATRIX_COLS 15
 
 /*
  * Keyboard Matrix Assignments
@@ -32,8 +32,8 @@
  *                  ROW2COL = ROW = Anode (+), COL = Cathode (-, marked on diode)
  *
  */
-#define MATRIX_ROW_PINS { A7, A6, A4, A5, A3 }
-#define MATRIX_COL_PINS { C7, C6, B6, B5, B4, D7, D6, F4, F5, F6, F7, B1, B2, B3, B7, E6, F0, F1 }
+#define MATRIX_ROW_PINS { A1, A0, A3, A2, A4 }
+#define MATRIX_COL_PINS { B0, B1, B2, B3, B7, D5, B4, D7, D6, B5, F6, F7, B6, C7, C6 }
 
 /* Debounce reduces chatter (unintended double-presses) - set 0 if debouncing is not needed */
 #define DEBOUNCE 5
@@ -55,5 +55,5 @@
 //#define NO_ACTION_ONESHOT
 
 /* disable these deprecated features by default */
-#define NO_ACTION_MACRO
-#define NO_ACTION_FUNCTION
+// #define NO_ACTION_MACRO
+// #define NO_ACTION_FUNCTION

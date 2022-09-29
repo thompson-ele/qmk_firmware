@@ -36,7 +36,7 @@
 
 #ifndef MUX_SEL_PIN
 #    define MUX_SEL_PINS \
-        { D1, D2, D3 }
+        { D0, D1, D2 }
 #endif
 
 // pin connections

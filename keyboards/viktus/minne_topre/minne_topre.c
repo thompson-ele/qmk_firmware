@@ -21,7 +21,7 @@
 #include "debug.h"
 
 #define LOW_THRESHOLD 55
-#define HIGH_THRESHOLD 100
+#define HIGH_THRESHOLD 65
 
 void keyboard_post_init_kb() {
     debug_enable = true;

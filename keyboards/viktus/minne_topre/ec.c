@@ -35,7 +35,7 @@
 #define ANALOG_PORT D4
 
 #ifndef MUX_SEL_PIN
-#    define MUX_SEL_PINS \
+#define MUX_SEL_PINS \
         { D1, D2, D3 }
 #endif
 
@@ -151,10 +151,10 @@ bool ec_matrix_scan(matrix_row_t current_matrix[]) {
             uint16_t high_threshold = config.high_threshold;
 
             // lower threshold for bottom outside mods
-            if (row == 3 && (col == 1 || col == 10)) {
+            /* if (row == 3 && (col == 1 || col == 10)) {
                 low_threshold -= 5;
                 high_threshold -= 10;
-            }
+            } */
 
             ec_sw_value[col][row] = ec_readkey_raw(col, row);
             updated |= ec_update_key(&current_matrix[row], col, ec_sw_value[col][row], low_threshold, high_threshold);
