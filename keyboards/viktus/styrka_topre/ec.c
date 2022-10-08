@@ -152,8 +152,8 @@ bool ec_matrix_scan(matrix_row_t current_matrix[]) {
 
             // lower threshold for backspace
             if (row == 0 && (col == 15 || col == 16)) {
-                low_threshold -= 5;
-                high_threshold -= 10;
+                low_threshold = 46;
+                high_threshold -= 50;
             }
 
             // Lower threshold for spacebar
